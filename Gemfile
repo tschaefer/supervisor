@@ -27,7 +27,7 @@ gem 'yabeda-puma-plugin'
 gem 'yabeda-rails'
 
 # Profiling
-gem 'pyroscope', '~> 1.1.7', require: false
+gem 'pyroscope', '~> 1.1.8', require: false
 
 # Application requirements
 gem 'addressable'
