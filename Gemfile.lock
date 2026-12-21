@@ -128,7 +128,7 @@ GEM
       raabro (~> 1.4)
     globalid (1.4.0)
       activesupport (>= 6.1)
-    hashie (6.0.0)
+    hashie (6.1.0)
       logger
     hotwire-spark (0.1.13)
       listen
